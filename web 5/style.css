@@ -1,0 +1,214 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, #00695c, #101820);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d4e8e4;
+}
+
+.gallery {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #1e2a32;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #0005;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #00c9a755;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.caption {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Slideshow modal */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.94);
+    align-items: center;
+    justify-content: center;
+    padding: 60px 65px 90px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.slide-content {
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+.slide-content img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    max-height: 70vh;
+    margin: 0 auto 15px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.slide-content h2 {
+    margin-bottom: 8px;
+}
+
+#slideCounter {
+    color: #ccc;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 42px;
+    cursor: pointer;
+}
+
+.nav {
+    position: absolute;
+    top: 45%;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    cursor: pointer;
+    background: #ffffff25;
+    color: white;
+    transition: background 0.3s;
+}
+
+.nav:hover {
+    background: #009688;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+.autoplay {
+    position: absolute;
+    bottom: 25px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #009688;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.autoplay:hover {
+    background: #00bfa5;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+    background: #0b1116;
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .gallery-item img {
+        height: 190px;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 230px;
+    }
+
+    .modal {
+        padding-left: 48px;
+        padding-right: 48px;
+    }
+
+    .nav {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
+    }
+
+    .prev {
+        left: 5px;
+    }
+
+    .next {
+        right: 5px;
+    }
+}

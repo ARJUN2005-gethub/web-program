@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 Sports Image Gallery</h1>
+        <p>Explore the excitement of cricket!</p>
+    </header>
+
+    <main>
+        <section class="gallery" id="gallery">
+            <!-- Images are created using JavaScript -->
+        </section>
+    </main>
+
+    <!-- Slideshow modal -->
+    <div class="modal" id="modal">
+        <button class="close" id="closeBtn" aria-label="Close">&times;</button>
+
+        <button class="nav prev" id="prevBtn"
+                aria-label="Previous image">&#10094;</button>
+
+        <div class="slide-content">
+            <img id="slideImage" src="" alt="Cricket slideshow image">
+            <h2 id="slideTitle"></h2>
+            <p id="slideCounter"></p>
+        </div>
+
+        <button class="nav next" id="nextBtn"
+                aria-label="Next image">&#10095;</button>
+
+        <button class="autoplay" id="autoBtn">▶ Auto-play</button>
+    </div>
+
+    <footer>
+        <p>Cricket Gallery | Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

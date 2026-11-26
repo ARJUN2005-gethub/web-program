@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprout – The soil sensor that tells you when to water</title>
+  <meta name="description" content="Sprout is a small soil sensor that sends a message to your phone when your plant is thirsty.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#top" class="logo">Sprout</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#demo">Try it</a>
+      <a href="#features">Features</a>
+      <a href="#buy">Buy</a>
+      <a href="#signup" class="btn btn-small">Get updates</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Product introduction -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your plant can finally tell you it's thirsty.</h1>
+        <p class="lead">Sprout is a coin-sized sensor you push into the soil. It checks moisture every hour and sends a message to your phone when it's time to water.</p>
+        <div class="hero-actions">
+          <a href="#buy" class="btn">Buy now – $29</a>
+          <a href="#demo" class="btn btn-ghost">See how it works</a>
+        </div>
+      </div>
+
+      <div class="demo" id="demo">
+        <div class="plant" id="plant" data-state="ok" aria-hidden="true">
+          <div class="leaf l1"></div><div class="leaf l2"></div><div class="stem"></div>
+          <div class="pot"><div class="soil" id="soil"></div></div>
+        </div>
+        <label for="moisture" class="demo-label">Drag to change the soil moisture</label>
+        <input type="range" id="moisture" min="0" max="100" value="55">
+        <p class="readout" aria-live="polite">
+          <strong id="moistureValue">55%</strong>
+          <span id="moistureMsg">Happy and hydrated. Nothing to do.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <h2>What Sprout does</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>Tells you when to water</h3>
+          <p>You get a message only when the soil is dry. No schedules to remember.</p>
+        </article>
+        <article class="feature">
+          <h3>Lasts a year on one battery</h3>
+          <p>A standard coin cell powers it for 12 months. Swap it and keep going.</p>
+        </article>
+        <article class="feature">
+          <h3>Splash-proof</h3>
+          <p>Water it, mist it, or leave it on a humid windowsill. Sprout keeps working.</p>
+        </article>
+        <article class="feature">
+          <h3>Sets up in a minute</h3>
+          <p>Push it into the soil, open the app, tap your plant. That's all.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Buy / CTA -->
+    <section class="section buy" id="buy">
+      <div class="buy-card">
+        <h2>Get your Sprout</h2>
+        <fieldset>
+          <legend>Choose a color</legend>
+          <div class="swatches" id="swatches">
+            <button type="button" class="swatch is-active" data-color="Moss" style="--c:#2E9E6B" aria-label="Moss" aria-pressed="true"></button>
+            <button type="button" class="swatch" data-color="Sky" style="--c:#4B9CD3" aria-label="Sky" aria-pressed="false"></button>
+            <button type="button" class="swatch" data-color="Sun" style="--c:#FFC93C" aria-label="Sun" aria-pressed="false"></button>
+          </div>
+        </fieldset>
+        <div class="qty">
+          <span>Quantity</span>
+          <button type="button" id="minus" aria-label="Fewer">−</button>
+          <output id="qty">1</output>
+          <button type="button" id="plus" aria-label="More">+</button>
+        </div>
+        <p class="total">Total: <strong id="total">$29</strong> <small id="saving"></small></p>
+        <button class="btn btn-wide" id="buyBtn">Buy now</button>
+        <p class="note" id="buyNote" aria-live="polite">Free shipping. 30-day returns.</p>
+      </div>
+    </section>
+
+    <!-- Sign up -->
+    <section class="section signup" id="signup">
+      <h2>Not ready yet? Get the launch email.</h2>
+      <form id="signupForm" novalidate>
+        <label for="email" class="sr-only">Email address</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+        <button class="btn">Sign up</button>
+      </form>
+      <p class="note" id="formMsg" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Sprout. Made for people who forget to water.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
